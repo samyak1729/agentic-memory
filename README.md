@@ -18,16 +18,55 @@ I got started through reading hermes codebase because i had to write a blog on t
 You can read the blog here: https://samyak1729.github.io/hermes-blog/
 
 ### Foundational Papers
-1. The "Sims" Agent (The Generative Memory Stream)
-2. MemGPT (The OS-Inspired Memory)
-3. Voyager (The Procedural Skill Library)
-4. Reflexion (The Self-Corrective Memory)
-5. MemoryBank (Long-term Personalization)
+1. Cognitive & Architectural Precursors
+- Episodic Memory (Tulving, 1972)
+- Global Workspace Theory (Baars, 1988 / 2019)
+
+2. Early LLM Agent Frameworks
+- ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., 2022)
+- Generative Agents: Interactive Simulacra of Human Behavior (Park et al., 2023)
+- MemGPT: Towards LLMs as Operating Systems (Packer et al., 2023)
+
+3. RAG as Memory Infrastructure
+- Retrieval-Augmented Generation (Lewis et al., 2020 — Meta AI)
+- HippoRAG: Neurobiologically Inspired Long-Term Memory for LLMs (2024)
+
+4. Structured & Graph-Based Memory
+- MemoryBank (2023)
+- From Local to Global: A Graph RAG Approach (2024 — Microsoft)
+
+5. Agentic Memory Systems (2024–2025)
+- A-MEM: Agentic Memory for LLM Agents (Xu et al., 2025)
+- Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory (2025)
+- AIOS: LLM Agent Operating System (2024)
+- MemOS: Memory Operating System (2025)
+
+6. Surveys & Taxonomies (Meta-Papers)
+- Memory in the Age of AI Agents: A Survey (Hu et al., Dec 2025)
+- Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey (2026)
+
 
 ### Additional Papers
-1. Continual Learning with Low Rank Adaptation (CoLoR) (Wistuba et al., 2023)
-2. Doc-to-LoRA / Text-to-LoRA (Sakana AI, 2026)
-3. Knowledge Access Beats Model Size: Memory Augmented Routing (Arxiv, 2026)
-4. Routing Memory: Lightweight Long-Term Memory via Vector-Quantized Routing (Sertel, 2026)
-5. LLM as an OS, Not a Session (Expansion on the original MemGPT concepts, 2025/2026)
-6. Behavioral Fingerprinting of Large Language Models (Pei et al., 2025)
+1. Continual Learning / LoRA Fine-tuning (Layer 1 — Behavioral Weights)
+- LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., 2021)
+- Progressive Neural Networks (Rusu et al., 2016 — DeepMind)
+- ORCA / LLaMA Adapter / QLoRA (2023)
+
+2. Hybrid Memory Routing (Layer 2 — Knowledge DB)
+- Cognitive Architectures for Language Agents — CoALA (Sumers et al., 2023)
+- HippoRAG (2024)
+- Retrieval meets Long Context LLMs (Xu et al., 2023)
+
+3. Behavioral Fingerprinting & Personalization
+- Hello Again! LLM-Powered Personalized Agent for Long-Term Dialogue (2024)
+- Towards Lifelong Dialogue Agents via Timeline-based Memory Management (2024)
+- IMHO: Fine-tuning LLMs for Individual Communication Style (2024)
+
+4. SLM as Orchestrator / On-Device Intelligence
+- Small Language Models (SLM) Survey (2024)
+- LLM in a Flash: Efficient LLM Inference with Limited Memory (Apple, 2023)
+- AIOS: LLM Agent Operating System (Mei et al., 2024)
+
+5. Evaluation & Benchmarks You'll Need
+- LoCoMo: Long-Context Conversational Memory Benchmark (2024)
+- LOCOMO + Mem0 evaluation framework
